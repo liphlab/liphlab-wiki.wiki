@@ -18,6 +18,19 @@ chmod 600 key_LIPH.pem.
 To create and attach volumes, refer to the [official documentation](https://userguide.cloudveneto.it/en/latest/ManagingStorage.html#create-a-volume), or follow these steps:
 1. Create a volume from CloudVeneto dashboard and attach it to the machine.
 2. On the virtual machine, locate the volume:
-```python
+```bash
 grep vdb /proc/partitions
+```
+3. __Only the first time__, format the volume:
+```bash
+sudo mkfs -t ext4 /dev/vdb
+```
+4. Assign a label to the volume, e.g. `NEURODATA`:
+```bash
+sudo e2label /dev/vdb NEURODATA
+```
+5. As a good practice, create a folder named `attached_volume` in `mnt`
+```bash
+cd ../../mnt
+sudo mkdir attached_volume
 ```
