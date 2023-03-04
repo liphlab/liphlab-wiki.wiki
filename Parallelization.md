@@ -6,15 +6,7 @@ Numba is a just-in-time (JIT) compiler for Python that allows for fast execution
 
 # Parallelization in Julia
 
-Julia has built-in support for parallel programming, making it easy to parallelize code and take advantage of multiple CPUs or nodes in a cluster. The specific implementation naturally depends on your scope. Here are some common examples:
-
-1. When you need to run a function in a separate process and retrieve the result, you can use @spawn and fetch. The @spawn macro creates a new task to run a given function in a separate process, while fetch retrieves the result. For example:
-```julia
-a = @spawn myfunction(x)
-b = @spawn myfunction(y)
-c = fetch(a) + fetch(b)
-```
-
+Julia has built-in support for parallel programming, making it easy to parallelize code and take advantage of multiple CPUs or nodes in a cluster. The specific implementation naturally depends on your scope. Here are some common examples. Suppose we have the following function:
 ```julia
 # Define the function to be run in parallel
 function my_function(x)
@@ -22,7 +14,16 @@ function my_function(x)
     result = x^2
     return result
 end
+```
 
+1. When you need to run a function in a separate process and retrieve the result, you can use @spawn and fetch. The @spawn macro creates a new task to run a given function in a separate process, while fetch retrieves the result. For example:
+```julia
+a = @spawn my_function(x)
+b = @spawn my_function(y)
+c = fetch(a) + fetch(b)
+```
+
+```julia
 # Specify the maximum number of CPU cores to use
 max_cores = 4
 
