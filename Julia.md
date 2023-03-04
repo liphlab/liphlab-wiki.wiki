@@ -4,3 +4,7 @@ Julia is a high-level, dynamic programming language designed specifically to mee
 
 This documentation will take you through the step-by-step process of installing Julia on both your local computer and virtual machine, as well as of configuring Julia with Anaconda environments to optimize the workflow.
 
+## Installing Julia in your machine
+
+## Installing Julia in your machine
+
