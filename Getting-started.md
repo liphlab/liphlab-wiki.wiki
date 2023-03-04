@@ -2,10 +2,10 @@
 Before creating a new virtual machine, consider to use one of the following virtual machines of the LIPh Lab:
 | Name | IP Address | Flavor |
 |-----------------|-----------------|-----------------|
-| LIPh_ECO | 10.64.37.228 | Row 1 Column 3 |
-| LIPh_NEURO | 10.64.37.193 | Row 2 Column 3 |
+| LIPh_ECO | 10.64.37.228 | 32cores 80GB 25GB |
+| LIPh_NEURO | 10.64.37.193 | 32cores 80GB 25GB |
 | LIPh_GENES | 10.64.37.103 | 32cores 48GB 25GB |
-| LIPh_Small | 10.64.37.40 | Row 3 Column 3 |
+| LIPh_Small | 10.64.37.40 | 32cores 48GB 25GB |
 
 
 To create a virtual machine, refer to the [official documentation](https://userguide.cloudveneto.it/en/latest/AdminVMs-nocontext.html#creating-virtual-machines), or follow these steps:
