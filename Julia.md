@@ -16,9 +16,20 @@ tar zxvf julia-1.8.1-linux-x86_64.tar.gz
 ```
 3. To make Julia executable with `julia`, add the full path of Julia’s bin directory to the `PATH` environment variable in `~/.bashrc`:
 ```sh
-vim ~/.bashrc
+nano ~/.bashrc
 ```
-
+4. Add the following line to the file:
+```bash
+export PATH="$PATH:~/julia-1.8.1/bin"
+```
+5. Make Julia executable loading the modified `~/.bashrc`:
+```sh
+source ~/.bashrc
+```
+6. Start your `Julia` session simply with
+```sh
+julia
+```
 
 ## Installing Julia in Anaconda environment
 
