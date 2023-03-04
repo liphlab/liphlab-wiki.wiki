@@ -50,8 +50,6 @@ jupyter notebook --no-browser --port=8080
 ```sh
 http://127.0.0.1:8080/?token=f927ab1add97477d122443f55bc61ebaba57ba09566d620cd
 ```
-Now the notebook will last open until you kill the session, even when you disconnect your computer from CloudVeneto. Here some useful commands for `tmux`:
-```
-CTRL+b
-```
+Now the notebook will last open until you kill the session, even when you disconnect your computer from CloudVeneto. 
+Some useful commands for `tmux` are listed [here](https://www.redhat.com/sysadmin/introduction-tmux-linux).
 
