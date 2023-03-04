@@ -5,3 +5,28 @@ Numba is a just-in-time (JIT) compiler for Python that allows for fast execution
  **TO BE DONE**
 
 # Parallelization in Julia
+
+```julia
+# Define the function to be run in parallel
+function my_function(x)
+    # Do some computationally intensive work
+    result = x^2
+    return result
+end
+
+# Specify the maximum number of CPU cores to use
+max_cores = 4
+
+# Add worker processes up to the maximum number of cores
+nprocs() < max_cores + 1 && addprocs(max_cores - nprocs() + 1)
+
+# Define a range of input values to pass to the function
+input_values = 1:10
+
+# Use pmap to run the function in parallel with up to the maximum number of cores
+results = pmap(my_function, input_values, batch_size=1, distributed=true, on_error=rethrow)
+
+# Print the results
+println(results)
+```
+
