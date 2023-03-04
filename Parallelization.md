@@ -6,6 +6,8 @@ Numba is a just-in-time (JIT) compiler for Python that allows for fast execution
 
 # Parallelization in Julia
 
+Julia has built-in support for parallel programming, making it easy to parallelize code and take advantage of multiple CPUs or nodes in a cluster. The specific implementation depends on your scope.
+
 ```julia
 # Define the function to be run in parallel
 function my_function(x)
