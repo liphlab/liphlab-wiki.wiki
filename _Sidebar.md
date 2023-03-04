@@ -3,4 +3,5 @@
 3. [Julia](./Julia)
 4. [Visual studio](./Visual-studio)
 5. [GitHub](./GitHub)
-6. [Journal templates](./Journal-templates)
+6. [Parallelization](./Parallelization)
+7. [Journal templates](./Journal-templates)
