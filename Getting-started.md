@@ -71,7 +71,7 @@ Remember to attach the volume each time you reboot!
 
 ***
 
-## Accessing the virtual machine
+## Accessing the Virtual Machine
 
 To access the virtual machine, follow these steps:
 1. On your virtual machine, create a `.ssh` folder:
