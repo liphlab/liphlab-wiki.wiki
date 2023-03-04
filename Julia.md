@@ -30,7 +30,7 @@ source ~/.bashrc
 ```sh
 julia
 ```
-If in the future you update Julia, remember to modify also `~/.bashrc`! At the end you can delete the file `julia-1.8.1-linux-x86_64.tar.gz`
+If in the future you update Julia, remember to modify also `~/.bashrc`! Finally, you can safely delete the file `julia-1.8.1-linux-x86_64.tar.gz`
 
 ## Installing Julia in Anaconda environment
 
