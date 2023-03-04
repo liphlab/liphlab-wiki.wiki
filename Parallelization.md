@@ -50,7 +50,7 @@ end
 println("Sum of results: $results")
 ```
 
-4. 
+4. If you want to specify the number of CPU cores to use in Julia, you can do so using the `addprocs` function. This function adds worker processes to the current Julia session, allowing you to distribute work across multiple CPUs. The number of worker processes you add determines the number of CPU cores that will be used. This is particular useful when you share a virtual machine with other people. Here's an example:
 ```julia
 # Specify the maximum number of CPU cores to use
 max_cores = 4
