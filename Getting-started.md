@@ -5,7 +5,7 @@ To create a virtual machine, refer to the [official documentation](https://userg
 2. Download the key and move it into the folder `.ssh` of your computer.
 3. Change the permission of your key:
 ```bash
-chmod 600 key_LIPH.pem.
+chmod 600 key_LIPH.pem
 ```
 4. Create the virtual machine using the dashboard, adding details (e.g. flavor) and selecting the key.
   
