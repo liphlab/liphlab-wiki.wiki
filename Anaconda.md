@@ -8,7 +8,7 @@ cd /tmp
 ```bash
 cd /tmp
 ```
-```python
+```console
 cd /tmp
 ```
 2. Download the latest version of [Anaconda](https://www.anaconda.com/products/distribution), e.g. `Anaconda3-2022.10-Linux-x86_64`, by running:
