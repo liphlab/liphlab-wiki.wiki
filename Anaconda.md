@@ -23,6 +23,19 @@ Though, it is sometimes useful to create isolated environments that have their o
 ```sh
 conda create --name myenv python=3.8
 ```
+2. Once the environment is created, activate it using the following command:
+```sh
+conda activate myenv
+```
+3. From now on, each library installed will be installed *only* in `myenv`. For instance the following command will install `pandas` only in the environment.
+```sh
+conda install pandas
+```
+4. You can deactivate the environment using the following command:
+```sh
+conda deactivate
+```
+
 ***
 # Installing Julia
 
