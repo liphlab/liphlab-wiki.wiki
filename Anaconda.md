@@ -20,7 +20,7 @@ bash Anaconda3-2022.10-Linux-x86_64.sh
 ***
 # Installing Julia
 
-To install Julia on your environment in Anaconda
+Install Julia on your environment in Anaconda by running:
 ```bash
 conda install -c conda-forge julia
 ```
