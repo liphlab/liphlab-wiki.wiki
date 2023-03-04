@@ -45,6 +45,8 @@ sudo mkdir attached_volume
 sudo mount LABEL=NEURODATA /mnt/attached_volume
 ```
 
+Add the sudo permissions!!!
+
 ***
 
 ## Creating Users
