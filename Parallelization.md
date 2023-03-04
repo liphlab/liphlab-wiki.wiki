@@ -16,7 +16,7 @@ function my_function(x)
 end
 ```
 
-1. When you need to run a function in a separate process and retrieve the result, you can use @spawn and fetch. The @spawn macro creates a new task to run a given function in a separate process, while fetch retrieves the result. For example:
+1. @spawn and fetch are used to run a function in a separate process and retrieve the result. The @spawn macro creates a new task to run a given function in a separate process, while fetch retrieves the result. For example:
 ```julia
 a = @spawn my_function(x)
 b = @spawn my_function(y)
@@ -34,6 +34,27 @@ input_values = 1:10
     println("Result for input $i: $result")
 end
 ```
+
+3. The @parallel macro is used for task-parallelism, where a set of independent tasks are executed in parallel. For example:
+```julia
+# Define a function that performs a time-consuming computation
+function my_function(x)
+    sleep(1)  # Simulate a time-consuming computation
+    return x^2
+end
+
+# Define a range of input values to pass to the function
+input_values = 1:10
+
+# Use @parallel to parallelize the computation across available processes
+results = @parallel (+) for i in input_values
+    my_function(i)
+end
+
+# Print the sum of the results
+println("Sum of results: $results")
+```
+
 
 Using @distributed and @parallel: These macros distribute work across multiple processes or threads. @distributed distributes iterations of a loop, while @parallel applies a function to each element of an array. For example:
 
