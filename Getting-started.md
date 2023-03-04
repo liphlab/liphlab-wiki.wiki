@@ -1,4 +1,4 @@
-# Creating a Virtual Machine
+## Creating a Virtual Machine
 
 To create a virtual machine, refer to the [official documentation](https://userguide.cloudveneto.it/en/latest/AdminVMs-nocontext.html#creating-virtual-machines), or follow these steps:
 1. Create a private key, e.g. `key_LIPH`, from the CloudVeneto dashboard.
@@ -11,7 +11,7 @@ chmod 600 key_LIPH.pem
   
 ***
 
-# Creating and Attaching Volumes
+## Creating and Attaching Volumes
 
 To create and attach volumes, refer to the [official documentation](https://userguide.cloudveneto.it/en/latest/ManagingStorage.html#create-a-volume), or follow these steps:
 1. Create a volume from CloudVeneto dashboard and attach it to the machine.
@@ -39,7 +39,7 @@ sudo mount LABEL=NEURODATA /mnt/attached_volume
 
 ***
 
-# Creating Users
+## Creating Users
 
 To create a user, e.g. `efermi`, run these commands on the virtual machine:
 1. Add user:
@@ -58,7 +58,7 @@ su - efermi
 
 ***
 
-# Setting up Personal Space on Volume
+## Setting up Personal Space on Volume
 
 To set up personal space on the volume, follow these steps:
 
@@ -71,7 +71,7 @@ Remember to attach the volume each time you reboot!
 
 ***
 
-# Accessing the virtual machine
+## Accessing the virtual machine
 
 To access the virtual machine, follow these steps:
 1. On your virtual machine, create a `.ssh` folder:
