@@ -1,1 +1,5 @@
 1. [Getting started](./Getting-started)
+2. [Anaconda](./Anaconda)
+3. [Visual studio](./Visual-studio)
+5. [GitHub](./GitHub)
+4. [Journal templates](./Journal-templates)
