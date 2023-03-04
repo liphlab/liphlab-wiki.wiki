@@ -35,11 +35,3 @@ conda install pandas
 ```sh
 conda deactivate
 ```
-
-***
-# Installing Julia
-
-Install Julia on your environment in Anaconda by running:
-```bash
-conda install -c conda-forge julia
-```
