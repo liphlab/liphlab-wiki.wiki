@@ -34,3 +34,54 @@ sudo e2label /dev/vdb NEURODATA
 cd ../../mnt
 sudo mkdir attached_volume
 ```
+6. __Each time you reboot your machine__, mount the volume:
+```bash
+sudo mount LABEL=NEURODATA /mnt/attached_volume
+```
+
+***
+
+# Creating Users
+
+To create a user, e.g. `efermi`, run these commands on the virtual machine:
+1. Add user:
+```bash
+sudo adduser efermi
+```
+2. Make a home directory:
+```bash
+mkhomedir_helper efermi
+```
+3. Give root permissions:
+```bash
+sudo usermod -aG sudo efermi
+su - efermi
+```
+
+***
+
+# Accessing the virtual machine
+
+To access the virtual machine, follow these steps:
+1. On your virtual machine, create a `.ssh` folder:
+```bash
+mkdir -m 700 .ssh
+```
+2. Create an `authorized_keys` file and manually copy the text of your public key (the one stored in CloudVeneto dashboard).
+```bash
+sudo nano .ssh/authorized_keys
+```
+1. On your computer, add a new host to the `.ssh/config` file:
+```bash
+Host gate_cloudveneto
+   HostName gate.cloudveneto.it
+   User efermi
+   IdentityFile ~/.ssh/key_LIPh.pem
+   ForwardX11 no
+
+Host liph_eco
+   HostName 10.64.37.X
+   User efermi
+   IdentityFile ~/.ssh/key_LIPh.pem
+   ProxyCommand ssh -W %h:%p gate_cloudveneto
+```bash
