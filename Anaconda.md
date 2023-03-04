@@ -36,14 +36,17 @@ conda install pandas
 conda deactivate
 ```
 
-## Running Jupyter Notebooks on the Virtual Machine
+## Running Jupyter Notebooks on the Virtual Machine with tmux
 To run Jupyter Notebooks on your virtual machine with the interface on your computer, follow these steps:
-*. Open a `tmux` (or a `screen`) session on your virtual machine:
+1. Open a `tmux` (or a `screen`) session on your virtual machine:
 ```sh
 tmux new
 ```
-*. Start a Jupyter session without the browser interface and with the port specified in your `.ssh/config`, e.g., `8080`:
+2. Start a Jupyter session without the browser interface and with the port specified in your `.ssh/config`, e.g., `8080`:
 ```sh
 jupyter notebook --no-browser --port=8080 
 ```
-*. F
+3. Follow the instructions on the screen, i.e., copy and paste to your browser:
+```sh
+http://127.0.0.1:8080/?token=...
+```
