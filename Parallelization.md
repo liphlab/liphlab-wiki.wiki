@@ -23,6 +23,20 @@ b = @spawn my_function(y)
 c = fetch(a) + fetch(b)
 ```
 
+2. The @distributed macro is used for data-parallelism, where a function is executed on a data set that can be split into smaller chunks that can be processed independently. For example:
+```julia
+# Define a range of input values to pass to the function
+input_values = 1:10
+
+# Use @distributed to parallelize the computation across available processes
+@distributed for i in input_values
+    result = my_function(i)
+    println("Result for input $i: $result")
+end
+```
+
+Using @distributed and @parallel: These macros distribute work across multiple processes or threads. @distributed distributes iterations of a loop, while @parallel applies a function to each element of an array. For example:
+
 ```julia
 # Specify the maximum number of CPU cores to use
 max_cores = 4
