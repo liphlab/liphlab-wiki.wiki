@@ -1,5 +1,13 @@
 ## Creating a Virtual Machine
 
+You probably don't need to create a new virtual machine, as you might want to have a user in one of the following virtual machines of the LIPh Lab:
+| Column 1 Header | Column 2 Header | Column 3 Header |
+|-----------------|-----------------|-----------------|
+| Row 1 Column 1 | Row 1 Column 2 | Row 1 Column 3 |
+| Row 2 Column 1 | Row 2 Column 2 | Row 2 Column 3 |
+| Row 3 Column 1 | Row 3 Column 2 | Row 3 Column 3 |
+
+
 To create a virtual machine, refer to the [official documentation](https://userguide.cloudveneto.it/en/latest/AdminVMs-nocontext.html#creating-virtual-machines), or follow these steps:
 1. Create a private key, e.g. `key_LIPH`, from the CloudVeneto dashboard.
 2. Download the key and move it into the folder `.ssh` of your computer.
