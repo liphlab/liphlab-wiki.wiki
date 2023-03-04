@@ -85,7 +85,7 @@ Host liph_eco
    IdentityFile ~/.ssh/key_LIPh.pem
    ProxyCommand ssh -W %h:%p gate_cloudveneto
 ```
-4. Open a terminal and run the following command, entering the master key when prompted:
+4. Open a terminal and run the following command, entering CloudVeneto master password when prompted:
 ```bash
 ssh liph_eco
 ```
