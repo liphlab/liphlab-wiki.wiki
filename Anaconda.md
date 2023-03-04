@@ -10,7 +10,7 @@ cd /tmp
 wget https://repo.anaconda.com/archive/Anaconda3-2022.10-Linux-x86_64.sh
 ```
 3. Install Anaconda by running:
-```bash
+```lua
 bash Anaconda3-2022.10-Linux-x86_64.sh
 ```
 
