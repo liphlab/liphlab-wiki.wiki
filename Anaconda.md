@@ -24,3 +24,11 @@ Install Julia on your environment in Anaconda by running:
 ```bash
 conda install -c conda-forge julia
 ```
+
+To use Julia with Jupyter Notebook, install the IJulia package:
+```bash
+julia
+```
+```julia
+using Pkg; Pkg.add(“IJulia”)
+```
