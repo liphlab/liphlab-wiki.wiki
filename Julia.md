@@ -30,6 +30,7 @@ source ~/.bashrc
 ```sh
 julia
 ```
+If in the future you update Julia, remember to modify also `~/.bashrc`!
 
 ## Installing Julia in Anaconda environment
 
