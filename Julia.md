@@ -6,7 +6,10 @@ This documentation will take you through the step-by-step process of installing 
 
 ## Installing Julia in your machine
 To install Julia in your machine follow these steps:
-1. Check out the last stable version at the [official website](https://julialang.org/downloads/)
+1. Check out the last stable version at the [official website](https://julialang.org/downloads/), e.g. `Julia 1.8.1`, the in your home directory run
+```sh
+wget https://julialang-s3.julialang.org/bin/linux/x64/1.8/julia-1.8.1-linux-x86_64.tar.gz
+```
 
 ## Installing Julia in Anaconda environment
 
