@@ -6,10 +6,19 @@ This documentation will take you through the step-by-step process of installing 
 
 ## Installing Julia in your machine
 To install Julia in your machine follow these steps:
-1. Check out the last stable version at the [official website](https://julialang.org/downloads/), e.g. `Julia 1.8.1`, the in your home directory run
+1. Check out the last stable version at the [official website](https://julialang.org/downloads/), e.g. `Julia 1.8.1`, the in your home directory download the official pre-compiled binary:
 ```sh
 wget https://julialang-s3.julialang.org/bin/linux/x64/1.8/julia-1.8.1-linux-x86_64.tar.gz
 ```
+2. Complete the installation, extracting the downloaded archive:
+```sh
+tar zxvf julia-1.8.1-linux-x86_64.tar.gz
+```
+3. To make Julia executable with `julia`, add the full path of Julia’s bin directory to the `PATH` environment variable in `~/.bashrc`:
+```sh
+vim ~/.bashrc
+```
+
 
 ## Installing Julia in Anaconda environment
 
