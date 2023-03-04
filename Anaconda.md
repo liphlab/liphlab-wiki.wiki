@@ -5,12 +5,7 @@ To install Anaconda on your virtual machine, follow these steps:
 ```sh
 cd /tmp
 ```
-```bash
-cd /tmp
-```
-```console
-cd /tmp
-```
+
 2. Download the latest version of [Anaconda](https://www.anaconda.com/products/distribution), e.g. `Anaconda3-2022.10-Linux-x86_64`, by running:
 ```bash
 wget https://repo.anaconda.com/archive/Anaconda3-2022.10-Linux-x86_64.sh
