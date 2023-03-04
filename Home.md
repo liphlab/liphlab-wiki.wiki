@@ -71,7 +71,7 @@ mkdir -m 700 .ssh
 ```bash
 sudo nano .ssh/authorized_keys
 ```
-1. On your computer, add a new host to the `.ssh/config` file:
+3. On your computer, add a new host to the `.ssh/config` file:
 ```bash
 Host gate_cloudveneto
    HostName gate.cloudveneto.it
@@ -84,4 +84,8 @@ Host liph_eco
    User efermi
    IdentityFile ~/.ssh/key_LIPh.pem
    ProxyCommand ssh -W %h:%p gate_cloudveneto
+```
+4. Open a terminal and run the following command, entering the master key when prompted:
+```bash
+ssh liph_eco
 ```
