@@ -60,6 +60,19 @@ su - efermi
 
 ***
 
+# Setting up Personal Space on Volume
+
+To set up personal space on the volume, follow these steps:
+
+1. Create a folder in the volume. Please, follow the suggested format, e.g. `data_efermi`.
+2. Create a symbolic link by running:
+```bash
+ln -s /mnt/attached_volume/data_efermi/ ~/data_efermi
+```
+Remember to attach the volume each time you reboot!
+
+***
+
 # Accessing the virtual machine
 
 To access the virtual machine, follow these steps:
