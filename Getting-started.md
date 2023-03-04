@@ -45,7 +45,6 @@ sudo mkdir attached_volume
 sudo mount LABEL=NEURODATA /mnt/attached_volume
 ```
 
-Add the sudo permissions!!!
 
 ***
 
@@ -77,6 +76,7 @@ To set up personal space on the volume, follow these steps:
 ```bash
 ln -s /mnt/attached_volume/data_efermi/ ~/data_efermi
 ```
+Add the sudo permission!!!
 Remember to attach the volume each time you reboot!
 
 ***
