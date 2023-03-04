@@ -11,6 +11,7 @@ Julia has built-in support for parallel programming, making it easy to paralleli
 # Define the function to be run in parallel
 function my_function(x)
     # Do some computationally intensive work
+    sleep(1)  # Simulate a time-consuming computation
     result = x^2
     return result
 end
@@ -37,12 +38,6 @@ end
 
 3. The @parallel macro is used for task-parallelism, where a set of independent tasks are executed in parallel. For example:
 ```julia
-# Define a function that performs a time-consuming computation
-function my_function(x)
-    sleep(1)  # Simulate a time-consuming computation
-    return x^2
-end
-
 # Define a range of input values to pass to the function
 input_values = 1:10
 
@@ -55,9 +50,7 @@ end
 println("Sum of results: $results")
 ```
 
-
-Using @distributed and @parallel: These macros distribute work across multiple processes or threads. @distributed distributes iterations of a loop, while @parallel applies a function to each element of an array. For example:
-
+4. 
 ```julia
 # Specify the maximum number of CPU cores to use
 max_cores = 4
@@ -74,4 +67,8 @@ results = pmap(my_function, input_values, batch_size=1, distributed=true, on_err
 # Print the results
 println(results)
 ```
+
+We use `pmap()` to run the function in parallel with up to the maximum number of cores. The `batch_size=1` argument specifies that each input value should be processed separately (rather than in batches), while `distributed=true` tells `pmap()` to use all available worker processes. The `on_error=rethrow` argument tells `pmap()` to re-throw any errors encountered during processing.
+
+
 
