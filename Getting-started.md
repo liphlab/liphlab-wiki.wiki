@@ -76,8 +76,15 @@ To set up personal space on the volume, follow these steps:
 ```bash
 ln -s /mnt/attached_volume/data_efermi/ ~/data_efermi
 ```
-Add the sudo permission!!!
+3. Set your user as owner of your space inside the volume by running:
+```bash
+sudo chown -R efermi /mnt/attached_volume/data_efermi
+```
+
 Remember to attach the volume each time you reboot!
+```bash
+sudo mount LABEL=NEURODATA /mnt/attached_volume
+```
 
 ***
 
