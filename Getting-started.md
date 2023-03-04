@@ -112,6 +112,7 @@ Host liph_eco
    User efermi
    IdentityFile ~/.ssh/key_LIPh.pem
    ProxyCommand ssh -W %h:%p gate_cloudveneto
+   LocalForward 8080 localhost:8080
 ```
 4. Open a terminal and run the following command, entering CloudVeneto master password when prompted:
 ```bash
