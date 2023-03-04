@@ -17,9 +17,10 @@ bash Anaconda3-2022.10-Linux-x86_64.sh
 
 ***
 # Setting up environments
-Once Anaconda is installed, a virtual environment `base` will be automatically loaded. For mostly everyday use, you don't need to create other environments. However, follow these steps, if you want to create isolated environments that have their own set of packages and dependencies, enabling you to switch between different projects without worrying about conflicts between packages.
-
-```lua
+Once Anaconda is installed, a virtual environment `base` will be automatically loaded. For mostly everyday use, you don't need to create other environments. 
+Though, it is sometimes useful to create isolated environments that have their own set of packages and dependencies, enabling you to switch between different projects without worrying about conflicts between packages. Here are some basic commands to manage your virtual environments:
+1. Create a virtual environment `myenv`. You may specify some specific version of your language (e.g. `python 3.8`):
+```sh
 conda create --name myenv python=3.8
 ```
 ***
