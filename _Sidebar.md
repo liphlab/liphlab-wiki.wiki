@@ -1,4 +1,5 @@
-## Accessing VMs
+
+# CloudVeneto: from zero to hero
 [Getting started](./Getting-started)
 
 [LIPh machines](./LIPh-machines---step-by-step)
