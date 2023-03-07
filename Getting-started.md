@@ -91,11 +91,14 @@ sudo mount LABEL=NEURODATA /mnt/attached_volume
 ## Accessing the Virtual Machine
 
 To access the virtual machine, follow these steps:
-1. On your virtual machine, create a `.ssh` folder:
+1. On your virtual machine, create a `.ssh` folder and create an `authorized_keys` file and manually copy the text of your public key (the one stored in CloudVeneto dashboard).
 ```bash
 mkdir -m 700 .ssh
+sudo nano .ssh/authorized_keys
 ```
-2. Create an `authorized_keys` file and manually copy the text of your public key (the one stored in CloudVeneto dashboard).
+2. On your computer, create a 
+
+Create an `authorized_keys` file and manually copy the text of your public key (the one stored in CloudVeneto dashboard).
 ```bash
 sudo nano .ssh/authorized_keys
 ```
