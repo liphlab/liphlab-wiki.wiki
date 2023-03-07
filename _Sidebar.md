@@ -1,4 +1,3 @@
-
 # CloudVeneto: from zero to hero
 [Getting started](./Getting-started)
 
