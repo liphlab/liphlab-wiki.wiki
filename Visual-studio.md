@@ -13,4 +13,7 @@ Open the settings, and find the `Remote - SSH` extension. Add the path to your c
 ## Github integration
 You can conveniently integrate VSCode with Github by adding the extension "Github Pull Requests and Issues". In this way, you will be able to easily push your code from the VM directly to Github. 
 
+## Useful extensions
+You can conveniently integrate VSCode with Github by adding the extension "Github Pull Requests and Issues". In this way, you will be able to easily push your code from the VM directly to Github. 
+
 
