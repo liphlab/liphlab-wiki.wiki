@@ -22,7 +22,9 @@ Host gate_cloudveneto
 ```
 and then you will be able to connect to the gate by typing `ssh gate` in your terminal.
 
-To avoid entering passwords and to connect to virtual machines in CloudVeneto, you will need a "key pair". Key pairs can be generated in different ways, including from the CloudVeneto Dashboard. If you want to generate your own key pair, you can type the following command in a terminal
+To avoid entering passwords and to connect to virtual machines in CloudVeneto, you will need a "key pair". An SSH keypair is a set of two keys that are used to authenticate a user and establish a secure encrypted connection over the SSH protocol. The two keys are known as the public key and the private key. The public key is shared with the server that the user wants to connect to, while the private key is kept secure on the user's local machine. 
+
+Key pairs can be generated in different ways, including from the CloudVeneto Dashboard. If you want to generate your own key pair, you can type the following command in a terminal
 ```bash
 ssh-keygen -t rsa -b 2048 -v
 ```
@@ -47,7 +49,7 @@ Then, your VM can be accessed directly through the gate with the command `ssh yo
 
 ***
 ## Creating a (slow) VM
-If you want your own project and your own VMs, you should [register in CloudVeneto](https://cloudveneto.ict.unipd.it/dashboard/auth/login/?next=/dashboard/). Once your project is set up (it may take a few days), you will have a given number of virtual CPUs (vCPUs) and RAM space to host your VMs. To create a virtual machine, refer to the [official documentation](https://userguide.cloudveneto.it/en/latest/AdminVMs-nocontext.html#creating-virtual-machines).
+If you want your own project and your own VMs, you should [register in CloudVeneto](https://cloudveneto.ict.unipd.it/dashboard/auth/login/?next=/dashboard/). Once your project is set up (it may take a few days), you will have a given number of virtual CPUs (vCPUs) and RAM space to host your VMs. To create a virtual machine, refer to the [official documentation](https://userguide.cloudveneto.it/en/latest/AdminVMs-nocontext.html#creating-virtual-machines). Honest suggestion: use this only if you can run your simulations for weeks, as at the moment the cores are very slow :)
 
 The important, not-to-be-missed steps are the following:
 1. Create a private SSH key, e.g. `your_KEY.pem`, from the CloudVeneto dashboard. 
@@ -91,77 +93,3 @@ sudo mount LABEL=DATA /mnt/attached_volume
 sudo chown -R $USER /mnt/attached_volume
 ```
 ***
-
-## Creating Users
-
-To create a user, e.g. `efermi`, run these commands on the virtual machine:
-1. Add user:
-```bash
-sudo adduser efermi
-```
-2. Make a home directory:
-```bash
-mkhomedir_helper efermi
-```
-3. Give root permissions:
-```bash
-sudo usermod -aG sudo efermi
-su - efermi
-```
-
-***
-
-## Setting up Personal Space on Volume
-
-To set up personal space on the volume, follow these steps:
-
-1. Create a folder in the volume. Please, follow the suggested format, e.g. `data_efermi`.
-2. Create a symbolic link by running:
-```bash
-ln -s /mnt/attached_volume/data_efermi/ ~/data_efermi
-```
-3. Set your user as owner of your space inside the volume by running:
-```bash
-sudo chown -R efermi /mnt/attached_volume/data_efermi
-```
-
-Remember to attach the volume each time you reboot!
-```bash
-sudo mount LABEL=NEURODATA /mnt/attached_volume
-```
-
-***
-
-## Accessing the Virtual Machine
-
-To access the virtual machine, follow these steps:
-1. On your virtual machine, create a `.ssh` folder and create an `authorized_keys` file and manually copy the text of your public key (the one stored in CloudVeneto dashboard).
-```bash
-mkdir -m 700 .ssh
-sudo nano .ssh/authorized_keys
-```
-2. On your computer, create a 
-
-Create an `authorized_keys` file and manually copy the text of your public key (the one stored in CloudVeneto dashboard).
-```bash
-sudo nano .ssh/authorized_keys
-```
-3. On your computer, add a new host to the `.ssh/config` file:
-```bash
-Host gate_cloudveneto
-   HostName gate.cloudveneto.it
-   User efermi
-   IdentityFile ~/.ssh/key_LIPh.pem
-   ForwardX11 no
-
-Host liph_eco
-   HostName 10.64.37.X
-   User efermi
-   IdentityFile ~/.ssh/key_LIPh.pem
-   ProxyCommand ssh -W %h:%p gate_cloudveneto
-   LocalForward 8080 localhost:8080
-```
-4. Open a terminal and run the following command, entering CloudVeneto master password when prompted:
-```bash
-ssh liph_eco
-```
