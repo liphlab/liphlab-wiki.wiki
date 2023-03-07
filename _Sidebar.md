@@ -1,5 +1,5 @@
 1. [Getting started](./Getting-started)
-2. [LIPh machines](./LIPh-machines-step-by-step)
+2. [LIPh machines](./LIPh-machines---step-by-step)
 3. [Anaconda](./Anaconda)
 4. [Julia](./Julia)
 5. [Visual studio](./Visual-studio)
