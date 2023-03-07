@@ -22,6 +22,7 @@ Host gate_cloudveneto
   User your_user_name
 ```
 where `your_user_name` is your INFN username.
+
 4. Check that you are able to connect to the gate by running `ssh gate`.
 
 ***
