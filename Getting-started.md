@@ -9,7 +9,7 @@ Thus, before creating a new virtual machine, consider using one of the shared vi
 | LIPh_GENES | 10.64.37.103 | 32cores 48GB 25GB |
 | LIPh_Small | 10.64.37.40 | 32cores 48GB 25GB |
 
-These VMs are hosted in the project "FIS03Teorici", built upon newer hardware. Multiple members of the group can access these machines, so keep in mind that the computational time will be sometimes shared. A step-by-step guide to accessing and using these LIPh machines can be found [here](./LIPh-machines---step-by-step).
+These VMs are hosted in the project *FIS03Teorici*, built upon newer hardware. Multiple members of the group can access these machines, so keep in mind that the computational time will be sometimes shared. A step-by-step guide to accessing and using these LIPh machines can be found [here](./LIPh-machines---step-by-step).
 
 ## Accessing VMs via SSH
 VMs in CloudVeneto can be accessed through SSH. Keep in mind that, usually, you cannot access virtual machines directly, but you need to go through a gate connection (`gate.cloudveneto.it`), for which you need an INFN account.
@@ -22,13 +22,13 @@ Host gate_cloudveneto
 ```
 and then you will be able to connect to the gate by typing `ssh gate` in your terminal.
 
-To avoid entering passwords and to connect to virtual machines in CloudVeneto, you will need a *key pair*. An SSH keypair is a set of two keys that are used to authenticate a user and establish a secure encrypted connection over the SSH protocol. The two keys are known as the public key and the private key. The public key is shared with the server that the user wants to connect to, while the private key is kept secure on the user's local machine. 
+To avoid entering passwords and to connect to virtual machines in CloudVeneto, you will need a *key pair*. An SSH keypair is a set of two keys that are used to authenticate a user and establish a secure encrypted connection over the SSH protocol. The two keys are known as the public key and the private key. The public key is shared with the server that the user wants to connect to, while the private key is kept secure on the user's local machine, i.e. your computer. 
 
 Key pairs can be generated in different ways, including from the CloudVeneto Dashboard. If you want to generate your own key pair, you can type the following command in a terminal
 ```bash
 ssh-keygen -t rsa -b 2048 -v
 ```
-Once you enter the file name (leave the passphrase empty), two files will be created. The `.pub` file is a public alphanumeric string, whereas the other file is your private key. Usually, the `.pem` extension is added to the private key. This keypair can be used to access directly to VMs. In your VM, inside the `.ssh` folder of your user there will be an `authorized_keys` file that contains the public keys. If you add the alphanumeric string contained in the `.pub` file, you will be able to connect to the machine with your private key through the command
+Once you enter the file name, e.g. `my_key`, and leave the passphrase empty, two files will be created. The `.pub` file is a public alphanumeric string, whereas the other file is your private key. Usually, the `.pem` extension is added to the private key. This keypair can be used to access directly to VMs. In your VM, inside the `.ssh` folder of your user there will be an `authorized_keys` file that contains the public keys. If you add the alphanumeric string contained in the `.pub` file, you will be able to connect to the machine with your private key through the command
 ```sh
 ssh -i /path/to/private_key.pem your_user_name_on_the_VM@your_VM_IP
 ```
