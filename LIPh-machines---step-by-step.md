@@ -94,3 +94,6 @@ Remember to attach the volume each time you reboot! Otherwise, you will create f
 sudo mount LABEL=DATA /mnt/attached_volume
 ```
 ***
+
+## Step 4: enjoy
+***
