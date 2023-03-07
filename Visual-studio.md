@@ -1,8 +1,8 @@
 # Installing Visual Studio Code
-Visual Studio Code (VSCode) is recommended to manage your code and folders in remote VMs. You can install it from the [official website](https://code.visualstudio.com/).
+Visual Studio Code (VSCode) is recommended to manage your code and folders, particularly in remote VMs. You can install it from the [official website](https://code.visualstudio.com/).
 
 ## Setting up the remote connection
-In VSCode, install the following extensions.
+If you want to use VSCode to connect remotely to the CloudVeneto VMs, install the following extensions.
 
 * Remote - SSH
 * Remote Explorer
