@@ -1,8 +1,17 @@
-1. [Getting started](./Getting-started)
-2. [LIPh machines](./LIPh-machines---step-by-step)
-3. [Anaconda](./Anaconda)
-4. [Julia](./Julia)
-5. [Visual studio](./Visual-studio)
-6. [GitHub](./GitHub)
-7. [Parallelization](./Parallelization)
-8. [Journal templates](./Journal-templates)
+## Accessing VMs
+[Getting started](./Getting-started)
+
+[LIPh machines](./LIPh-machines---step-by-step)
+
+## Using VMs
+[Anaconda](./Anaconda)
+
+[Julia](./Julia)
+
+[Visual studio](./Visual-studio)
+
+[GitHub](./GitHub)
+
+[Parallelization](./Parallelization)
+
+[Journal templates](./Journal-templates)
