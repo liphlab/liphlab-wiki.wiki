@@ -3,7 +3,8 @@
 
 [LIPh machines](./LIPh-machines---step-by-step)
 
-## Using VMs
+# Coding as a pro
+## Programming languages & environments
 [Anaconda](./Anaconda)
 
 [Julia](./Julia)
