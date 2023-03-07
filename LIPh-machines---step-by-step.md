@@ -37,13 +37,13 @@ Enter the filename, and leave the passphrase empty. Two files will be created. T
 
 In the config file, add the host
 ```sh
-Host your_VM
+Host your_VM_name
   HostName your_VM_IP
   User your_user_name_on_the_VM
   IdentityFile /path/to/private_key.pem
   ProxyJump gate_cloudveneto
 ```
-where `your_VM_IP` is the IP of the LIPh machine, `your_user_name_on_the_VM` will be your username (in this guide, we will use `efermi`), and `/path/to/private_key.pem` is the path to your private key (e.g., `~/.ssh/private_key.pem`).
+where `your_VM_IP` is the IP of the LIPh machine, `your_user_name_on_the_VM` will be your username (in this guide, we will use `efermi`), and `/path/to/private_key.pem` is the path to your private key (e.g., `~/.ssh/private_key.pem`). Personalize `your_VM_name` as you prefer (e.g., `liph_neuro` or `liph_eco`).
 
 ***
 
@@ -69,62 +69,28 @@ cd ~/.ssh
 sudo nano authorized_keys
 ```
 and copy your public key. Save the `authorized_keys` file.
-5. In your own computer, add the host
-to the `config` file inside your local `.ssh` folder.
+5. Log out of the VM. In your own computer, check that you can connect to the VM by running `ssh your_VM_name`.
+
 ***
 
 ## Step 3: setting up personal space
-
-1. Create a folder in the volume, usually in `/mnt/attached_volume`. Please, follow the suggested format, e.g. `data_efermi`:
+Login to the VM. You will now need to create a data folder in the shared volume.
+1. Create a folder in the volume, located `/mnt/attached_volume`. Please, follow the suggested format, e.g. `data_efermi`:
 ```bash
 sudo mkdir /mnt/attached_volume/data_efermi
 ```
-2. Create a symbolic link by running:
+2. Create a symbolic link in your home folder by running:
 ```bash
 ln -s /mnt/attached_volume/data_efermi/ ~/data_efermi
 ```
-3. Set your user as owner of your space inside the volume by running:
+3. Set your user as the owner of your space inside the volume by running:
 ```bash
 sudo chown -R efermi /mnt/attached_volume/data_efermi
 ```
+4. Check that you can access the directory by running `cd ~/data_efermi`.
 
-Remember to attach the volume each time you reboot!
+Remember to attach the volume each time you reboot! Otherwise, you will create files in the limited space of the root disk of the VM.
 ```bash
-sudo mount LABEL=NEURODATA /mnt/attached_volume
+sudo mount LABEL=DATA /mnt/attached_volume
 ```
-
 ***
-
-## Accessing the Virtual Machine
-
-To access the virtual machine, follow these steps:
-1. On your virtual machine, create a `.ssh` folder and create an `authorized_keys` file and manually copy the text of your public key (the one stored in CloudVeneto dashboard).
-```bash
-mkdir -m 700 .ssh
-sudo nano .ssh/authorized_keys
-```
-2. On your computer, create a 
-
-Create an `authorized_keys` file and manually copy the text of your public key (the one stored in CloudVeneto dashboard).
-```bash
-sudo nano .ssh/authorized_keys
-```
-3. On your computer, add a new host to the `.ssh/config` file:
-```bash
-Host gate_cloudveneto
-   HostName gate.cloudveneto.it
-   User efermi
-   IdentityFile ~/.ssh/key_LIPh.pem
-   ForwardX11 no
-
-Host liph_eco
-   HostName 10.64.37.X
-   User efermi
-   IdentityFile ~/.ssh/key_LIPh.pem
-   ProxyCommand ssh -W %h:%p gate_cloudveneto
-   LocalForward 8080 localhost:8080
-```
-4. Open a terminal and run the following command, entering CloudVeneto master password when prompted:
-```bash
-ssh liph_eco
-```
