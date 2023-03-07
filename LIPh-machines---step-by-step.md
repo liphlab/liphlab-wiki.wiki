@@ -96,4 +96,14 @@ sudo mount LABEL=DATA /mnt/attached_volume
 ***
 
 ## Step 4: enjoy
+You will be able to run code in the VM now. Please **always** install Anaconda if you use Python, as explained [here](./Anaconda), to avoid messing up the default installation of the system.
+
+Once you connect with SSH from the terminal, you have a number of options. [Visual Studio Code](Visual-studio) is recommended to manage folders, files, and Github integration. In general, once you close the terminal with which you opened the SSH connection, the process it is running will also stop. To avoid this, you need to use terminal managers such as `tmux` and `screen`, that can be detached and will leave processes running even after you close the SSH connection.
+
+For instance, if you want to run the Python script `~/efermi/data_efermi/script.py`, you can do the following.
+1. Open the SSH connection with `ssh your_VM_name`.
+2. Create a new terminal with `tmux new-session -s new_terminal`. You will be moved to a new terminal.
+3. Run your script `python3 ~/efermi/data_efermi/script.py`
+4. Detach from the terminal by pressing `Ctrl + B` and then `D`. You will be moved back to the previous terminal.
+5. You can now close the SSH connection. You can always attach to the other terminal by typing `tmux attach -t new_terminal`. You can have as many terminals as you want.
 ***
