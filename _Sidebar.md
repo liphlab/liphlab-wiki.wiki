@@ -3,8 +3,7 @@
 
 [LIPh machines](./LIPh-machines---step-by-step)
 
-# Become a code mater
-## Programming languages & environments
+# Become a code master
 [Anaconda](./Anaconda)
 
 [Julia](./Julia)
@@ -14,3 +13,5 @@
 [GitHub](./GitHub)
 
 [Parallelization](./Parallelization)
+
+# Academic life
