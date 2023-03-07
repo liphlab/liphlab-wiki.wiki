@@ -14,10 +14,17 @@
 
 [Parallelization](./Parallelization)
 
+## Visualization
+[Plots with Matplotlib]
+
+[Inkscape]
+
 # Academic life
 [Scholar, Scopus and indexing]
 
-[Academic Journals]
+[Academic journals]
+
+[Conferences & presentations]
 
 ## PhD life
 [Travelling & missions]
