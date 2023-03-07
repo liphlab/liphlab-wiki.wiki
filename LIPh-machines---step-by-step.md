@@ -13,17 +13,36 @@ Depending on what you are working on, you can ask to access them. You will have 
 
 ## Step 0: setting up the gate connection
 As detailed in [here](./Getting-started), CloudVeneto machines can be accessed through an INFN gate. If you are connected to the INFN lan, this step can be skipped, but you will not be able to access the VMs from home or a WiFi connection.
-1. Register with INFN.
+1. Register with INFN, to get a username (e.g. `efermi`) and a password (e.g. `password`).
+2. Check that you are able to connect to the gate by running the following and writing your password when prompted:
+```sh
+   ssh efermi@gate.cloudveneto.it
+```
 2. In your computer, enter the hidden `.ssh` folder in your home directory.
-3. In the `config` file, add the host
+```sh
+   cd .ssh
+```
+3. To login without password, you can use a keypair (e.g., `gate_key`), which is different from the one you use to connect to your VM described in the next section). Create public and private keys: 
+```sh
+   ssh-keygen
+```
+and write `gate_key` as file name in which to save the key.
+4. Copy the public key to the gate as follows:
+```sh
+   ssh-copy-id -i ~/.ssh/gate_key.pub efermi@gate.cloudveneto.it
+```
+5. In the `config` file, add the host
 ```sh
 Host gate_cloudveneto
-  HostName gate.cloudveneto.it
-  User your_user_name
+   HostName gate.cloudveneto.it
+   User efermi
+   IdentityFile ~/.ssh/gate_key
+   ForwardX11 no
 ```
-where `your_user_name` is your INFN username.
-
-4. Check that you are able to connect to the gate by running `ssh gate`.
+where `efermi` is your INFN username. From now on you can access the gate with:
+```sh
+ssh gate_cloudveneto
+```
 
 ***
 
