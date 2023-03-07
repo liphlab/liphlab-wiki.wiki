@@ -13,5 +13,3 @@
 [GitHub](./GitHub)
 
 [Parallelization](./Parallelization)
-
-[Journal templates](./Journal-templates)
