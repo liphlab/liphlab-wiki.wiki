@@ -3,7 +3,7 @@
 
 [LIPh machines](./LIPh-machines---step-by-step)
 
-# Coding as a pro
+# Become a code mater
 ## Programming languages & environments
 [Anaconda](./Anaconda)
 
