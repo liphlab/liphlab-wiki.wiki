@@ -15,3 +15,9 @@
 [Parallelization](./Parallelization)
 
 # Academic life
+[Scholar, Scopus and indexing]
+
+[Academic Journals]
+
+# PhD life
+[Travelling & missions]
