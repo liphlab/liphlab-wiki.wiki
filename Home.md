@@ -1,4 +1,4 @@
-Welcome to the CloudVeneto for dummies wiki!
+Welcome to the wiki of the Laboratory of Interdisciplinary Physics @ UNIPD!
 
-The aim of this guide is to help you setting up a standardized programming environment on CloudVeneto machines.
+The aim of this wiki is to help you familiarize with the resources of the lab. In particular, you can find a section dedicated to help you setting up a standardized programming environment on CloudVeneto machines.
 
