@@ -22,7 +22,7 @@ Host gate_cloudveneto
 ```
 and then you will be able to connect to the gate by typing `ssh gate` in your terminal.
 
-To avoid entering passwords and to connect to virtual machines in CloudVeneto, you will need a "key pair". An SSH keypair is a set of two keys that are used to authenticate a user and establish a secure encrypted connection over the SSH protocol. The two keys are known as the public key and the private key. The public key is shared with the server that the user wants to connect to, while the private key is kept secure on the user's local machine. 
+To avoid entering passwords and to connect to virtual machines in CloudVeneto, you will need a *key pair*. An SSH keypair is a set of two keys that are used to authenticate a user and establish a secure encrypted connection over the SSH protocol. The two keys are known as the public key and the private key. The public key is shared with the server that the user wants to connect to, while the private key is kept secure on the user's local machine. 
 
 Key pairs can be generated in different ways, including from the CloudVeneto Dashboard. If you want to generate your own key pair, you can type the following command in a terminal
 ```bash
