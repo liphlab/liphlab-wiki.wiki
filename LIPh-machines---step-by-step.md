@@ -27,6 +27,7 @@ As detailed in [here](./Getting-started), CloudVeneto machines can be accessed t
    ssh-keygen
 ```
 and write `gate_key` as file name in which to save the key.
+
 4. Copy the public key to the gate as follows:
 ```sh
    ssh-copy-id -i ~/.ssh/gate_key.pub efermi@gate.cloudveneto.it
