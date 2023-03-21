@@ -8,7 +8,7 @@
 
 [Julia](./Julia)
 
-[Visual studio](./Visual-studio)
+[Visual Studio](./Visual-studio)
 
 [GitHub](./GitHub)
 
