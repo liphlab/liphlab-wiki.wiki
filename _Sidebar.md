@@ -4,7 +4,7 @@
 [LIPh machines](./LIPh-machines---step-by-step)
 
 # Become a code master
-[Anaconda](./Conda)
+[Conda](./Conda)
 
 [Julia](./Julia)
 
