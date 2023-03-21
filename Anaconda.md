@@ -20,10 +20,11 @@ cd /data_efermi
 ```sh
 wget https://repo.anaconda.com/archive/Anaconda3-2022.10-Linux-x86_64.sh
 ```
-3. Install Anaconda by running:
+3. Install Anaconda or Miniconda by running:
 ```sh
 bash Anaconda3-2022.10-Linux-x86_64.sh
 ```
+4. At the end of the installation, it will ask for the installation path, e.g. `~/data_efermi/Anaconda3`.
 
 ***
 # Setting up environments
