@@ -1,13 +1,22 @@
-# Installing Anaconda
+Anaconda and Miniconda are both popular distribution platforms for Python, and they both use the Conda package manager, which simplifies the installation and management of packages and dependencies.
 
-To install Anaconda on your virtual machine, follow these steps:
+Anaconda is a full-featured distribution platform that comes with a comprehensive set of pre-installed packages, as well as a user-friendly graphical interface for managing packages and creating virtual environments.
 
-1. From the home directory, navigate to the temporary files folder by running
+Miniconda, on the other hand, is a minimal version of Anaconda that includes only the basic components needed to run Python and the Conda package manager. It allows users to install only the packages they need, making it a more lightweight and customizable option than Anaconda.
+
+We thus recommend to prefer the installation of Miniconda.
+
+# Installing Anaconda or Miniconda
+
+Due to space limitation, we strongly suggest to install Anaconda or Miniconda on your volume (e.g. on `data_efermi`).
+To install Anaconda or Miniconda on your virtual machine, follow these steps:
+
+1. From the home directory, move to your volume navigate to the temporary files folder by running
 ```sh
-cd /tmp
+cd /data_efermi
 ```
 
-2. Download the latest version of [Anaconda](https://www.anaconda.com/products/distribution), e.g. `Anaconda3-2022.10-Linux-x86_64`, by running:
+2. Download the latest version of [Anaconda](https://www.anaconda.com/products/distribution), e.g. `Anaconda3-2022.10-Linux-x86_64`, or [Miniconda](https://www.repo.anaconda.com/miniconda) by running:
 ```sh
 wget https://repo.anaconda.com/archive/Anaconda3-2022.10-Linux-x86_64.sh
 ```
