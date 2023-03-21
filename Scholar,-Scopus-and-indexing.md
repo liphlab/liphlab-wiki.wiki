@@ -1,0 +1,1 @@
+Google Scholar and Scopus are two popular indexing services useful for discovering scholarly literature and for keeping track of citations.
