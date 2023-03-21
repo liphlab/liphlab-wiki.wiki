@@ -1,0 +1,1 @@
+GitHub is a web-based platform that allows users to host, share, and collaborate on code projects. Users can create and manage repositories, upload code, track changes, and merge contributions from other users, all through a user-friendly interface that integrates with Git version control software.
