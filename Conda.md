@@ -4,7 +4,7 @@ Anaconda is a full-featured distribution platform that comes with a comprehensiv
 
 Miniconda, on the other hand, is a minimal version of Anaconda that includes only the basic components needed to run Python and the Conda package manager. It allows users to install only the packages they need, making it a more lightweight and customizable option than Anaconda.
 
-We thus recommend to prefer the installation of Miniconda.
+We thus recommend to install Miniconda.
 
 # Installing Anaconda or Miniconda
 
