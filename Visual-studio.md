@@ -1,5 +1,5 @@
 # Installing Visual Studio Code
-Visual Studio Code (VSCode) is recommended to manage your code and folders, particularly in remote VMs. You can install it from the [official website](https://code.visualstudio.com/). You can find a list of useful commands [here](/liphlab-wiki/material/VS_code/keyboard-shortcuts-macos.pdf).
+Visual Studio Code (VSCode) is recommended to manage your code and folders, particularly in remote VMs. You can install it from the [official website](https://code.visualstudio.com/). You can find a list of useful commands [here](https://github.com/liphlab/liphlab-wiki/blob/main/material/VS_code/keyboard-shortcuts-macos.pdf).
 
 ## Setting up the remote connection
 If you want to use VSCode to connect remotely to the CloudVeneto VMs, install the following extensions.
