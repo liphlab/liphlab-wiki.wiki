@@ -1,6 +1,7 @@
 # Installing Anaconda
 
 To install Anaconda on your virtual machine, follow these steps:
+
 1. From the home directory, navigate to the temporary files folder by running
 ```sh
 cd /tmp
