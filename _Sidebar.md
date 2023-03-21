@@ -20,7 +20,7 @@
 [Inkscape]
 
 # Academic life
-[Scholar, Scopus and indexing]
+[Scholar, Scopus and indexing](./Scholar,-Scopus-and-indexing)
 
 [Academic journals]
 
