@@ -114,6 +114,7 @@ Remember to attach the volume each time you reboot! Otherwise, you will create f
 ```bash
 sudo mount LABEL=DATA /mnt/attached_volume
 ```
+where `DATA` is the label of the partition (e.g. `ECODATA`).
 ***
 
 ## Step 4: enjoy
