@@ -27,6 +27,6 @@
 [Conferences & presentations]
 
 ## PhD life
-[Travelling & missions]
+[Travelling & missions](./Travelling-and-Missions)
 
 [Stationery and materials]
