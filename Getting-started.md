@@ -88,7 +88,8 @@ sudo mkdir attached_volume
 ```bash
 sudo mount LABEL=DATA /mnt/attached_volume
 ```
-For the `ECO` machine the label is `ECODATA`
+For the `ECO` machine the label is `ECODATA`.
+
 7. Claim ownership of the folder, if needed:
 ```bash
 sudo chown -R $USER /mnt/attached_volume
