@@ -88,9 +88,14 @@ sudo mkdir attached_volume
 ```bash
 sudo mount LABEL=DATA /mnt/attached_volume
 ```
-For the `ECO` machine the label is `ECODATA`. If you don't remember the label, you can search for attached volumes by 
+For the `ECO` machine the label is `ECODATA`. 
+If you don't remember the label, you can search for attached volumes by 
 ```bash
 grep vdb /proc/partitions
+```
+Then, if it is attached, it will show up and you can mount it using
+```bash
+sudo mount /dev/vdb /mnt/attached_volume
 ```
 7. Claim ownership of the folder, if needed:
 ```bash
