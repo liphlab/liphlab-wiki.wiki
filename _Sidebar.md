@@ -1,3 +1,6 @@
+# Join the LIPh
+[A primer to the LIPh life](./Join-the-LIPh)
+
 # CloudVeneto: from zero to hero
 [Getting started](./Getting-started)
 
