@@ -1,6 +1,6 @@
-# (en)Join the LIPh!
+# Welcome to the LIPh!
 
-Welcome to the LIPh! Here's a list of useful suggestions and good practices to help you get started with your work at the LIPh and the Physics Department.
+Here's a list of useful suggestions and good practices to help you get started with your work at the LIPh and the Physics Department.
 
 ## Internet Connection
 
