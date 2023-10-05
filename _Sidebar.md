@@ -29,6 +29,8 @@
 
 [Conferences & presentations]
 
+[Useful material](./Useful-materials)
+
 ## PhD life
 [Travelling & missions](./Traveling-and-Missions)
 
