@@ -18,7 +18,7 @@
 [Parallelization](./Parallelization)
 
 ## Visualization
-[Plots with Matplotlib]
+[Plots with Matplotlib](./Plots-with-Matplotlib)
 
 [Inkscape]
 
