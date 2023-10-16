@@ -12,7 +12,7 @@ Once the mission is over, you will have to insert all the related expenses and a
 |-------|-------------|
 | Destinazione | Insert the name of the city you are going to |
 | Oggetto della missione | Why are you going, e.g., conference/school/workshop name |
-| Scopo missione | Select “Missioni per attività di ricerca (REGOLAMENTO DI ATENEO” |
+| Scopo missione | Select “Missioni per attività di ricerca (REGOLAMENTO DI ATENEO)” |
 | Luogo di partenza | Leave “Padova (PD) - 20 - Italia”, unless you are leaving from somewhere else. This is only relevant to the insurance. |
 | Data/Ora inizio missione | The date and time you are planning to leave. Notice that if the event starts on whatever date, it is fine to leave one or two days before if needed. |
 | Data/Ora inizio missione | The date and time you are planning to come back. As before, it is fine to leave the day after the event is over. |
