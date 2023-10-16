@@ -3,7 +3,7 @@
 # Tips to make figures for scientific papers 
 Or how to try  and present your work in a graphically-pleasing way for top journals.
 
-![Slide 1 Image](https://github.com/liphlab/liphlab-wiki/blob/main/material/slide_1_image.png)
+![Slide 1 Image](https://github.com/liphlab/liphlab-wiki/blob/main/material/tips_figures/slide_1_image.png)
 
 ## Slide 2
 
