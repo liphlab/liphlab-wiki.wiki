@@ -29,11 +29,10 @@ Once the mission is over, you will have to insert all the related expenses and a
 | Coordinatore del Corso di Dottorato  | Select this option and then, after confirming, write the name of the coordinator of the PhD school. At the time of this writing, GIULIO MONACO (giulio.monaco@unipd.it). |
 
 
-
-You might consider using the following tool:
+After the mission, you might consider using the following tool:
 
 ```
 javascript:document.body.contentEditable='true'; document.designMode='on'; void 0
 ```
 
-Another useful tool is [Sejda](https://www.sejda.com/it/pdf-editor)
+Another useful tool is [Sejda](https://www.sejda.com/it/pdf-editor).
