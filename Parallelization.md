@@ -1,3 +1,52 @@
+# Simple Parallelization in Python
+
+When working with stochastic models, where you need to run multiple simulations either with varying parameters or multiple times, an effective and efficient approach is to use Python in conjunction with bash scripting. This method leverages the power of parallel processing, significantly reducing computation time.
+
+Firstly, create a Python script capable of running a single instance of your simulation. Design this script to accept input parameters using the `sys` library. This setup allows for flexible and dynamic adjustment of simulation parameters at runtime. Your Python script should focus on processing these parameters to run the simulation and then output the results, either to a file or standard output.
+
+Next, write a bash script to automate the running of multiple instances of your Python script. This bash script will iterate over a predefined set of parameters or a range of values, invoking the Python script with each different set of parameters. Here, you can exploit bash's ability to run processes in parallel. By using commands like `&` (to run processes in the background) and `wait` (to synchronize the completion of background processes), you can execute multiple instances of your simulation concurrently. This parallel execution is especially beneficial when dealing with large-scale simulations or when performing extensive parameter sweeps.
+
+Here's a simple example to illustrate this approach:
+
+1. Python Script (simulate.py): Accepts parameters and runs a single simulation.
+```python
+import sys
+
+# Example function to simulate model
+def run_simulation(param):
+    # Simulation logic here
+    pass
+
+if __name__ == "__main__":
+    parameter = sys.argv[1]
+    run_simulation(parameter)
+```
+
+2. Bash Script (run_simulations.sh): Iterates over parameters, running simulations in parallel.
+```bash
+#!/bin/bash
+
+# Path to your Python script
+PYTHON_SCRIPT="./simulate.py"
+
+# Define the number of cores
+NUM_CORES=$(nproc)
+
+# Example parameters for illustration
+START=1
+END=5
+STEP=1
+
+# Use a subshell to prepare the arguments and pipe them to xargs
+(
+for param in $(seq $START $STEP $END); do
+    # Print the arguments for each simulation
+    printf "%s %d\n" "$PYTHON_SCRIPT" "$param"
+done
+) | xargs -I {} -P $NUM_CORES sh -c "python {}"
+
+```
+
 # Parallelization in Python - Numba
 
 Numba is a just-in-time (JIT) compiler for Python that allows for fast execution of Python code by translating it into optimized machine code at runtime. Numba works by analyzing and optimizing the code at the function level, and can automatically parallelize loops and other computations across multiple CPU cores or GPUs. This makes it a powerful tool for accelerating Python code without the need to rewrite it in another language. In this wiki, we will provide an introduction to Numba and explore its various features and capabilities.
