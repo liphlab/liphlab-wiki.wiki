@@ -1,5 +1,5 @@
 # Virtual Machines
-Virtual Machines (VMs) are remote virtual environments that simulate the hardware and resources of a physical computer. You can connect to a VM a run code remotely, via SSH, 24/7. CloudVeneto, which hosts the physical remote servers, can give you some (very) limited resources to create VMs inside your own project, to which you have exclusive access. However, at this time, CloudVeneto cores are extremely slow, and the only benefit would be RAM availability.
+Virtual Machines (VMs) are remote virtual environments that simulate the hardware and resources of a physical computer. You can connect to a VM and run code remotely, via SSH, 24/7. CloudVeneto, which hosts the physical remote servers, can give you some (very) limited resources to create VMs inside your own project, to which you have exclusive access. However, at this time, CloudVeneto cores are extremely slow, and the only benefit would be RAM availability.
 
 Thus, before creating a new virtual machine, consider using one of the shared virtual machines of the LIPh Lab:
 | Name | IP Address | Flavor |
