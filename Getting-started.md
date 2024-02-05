@@ -30,7 +30,7 @@ ssh-keygen -t rsa -b 2048 -v
 ```
 Once you enter the file name, e.g. `my_key`, and leave the passphrase empty, two files will be created. The `.pub` file is a public alphanumeric string, whereas the other file is your private key. Usually, the `.pem` extension is added to the private key. This keypair can be used to access directly to VMs. In your VM, inside the `.ssh` folder of your user there will be an `authorized_keys` file that contains the public keys. If you add the alphanumeric string contained in the `.pub` file, you will be able to connect to the machine with your private key through the command
 ```sh
-ssh -i /path/to/private_key.pem your_user_name_on_the_VM@your_VM_IP
+scp -i /path/to/private_key.pem your_user_name_on_the_VM@your_VM_IP
 ```
 where `your_VM_IP` is the IP address of the machine, `your_user_name_on_the_VM` is the username, and you need to specify the path to your `.pem` file. Keypairs can also be created from the CloudVeneto dashboard. The public alphanumeric string will be displayed in the dashboard, and the private key will be downloaded at the moment of creation. It is advised to put the keypair inside the hidden `.ssh` folder. Then, you need to make the key private using the command
 ```bash
